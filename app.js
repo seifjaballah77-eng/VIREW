@@ -38,6 +38,11 @@ $$('[data-view]').forEach(b=>b.addEventListener('click',()=>showView(b.dataset.v
 $('#closeProfile').onclick=()=>profileDialog.close();
 $('#profileForm').addEventListener('submit',async e=>{e.preventDefault();if(!requireUser())return;const updates={display_name:$('#editDisplayName').value.trim(),username:$('#editUsername').value.trim().toLowerCase(),bio:$('#editBio').value.trim(),updated_at:new Date().toISOString()};const {error}=await client.from('profiles').update(updates).eq('id',currentUser.id);if(error)toast(error.message);else{profileDialog.close();await loadProfile();toast('تم تحديث الملف الشخصي');showProfile();}});
 $('#mobileCreate').title='إنشاء منشور';
+client.channel('virew-live-feed')
+ .on('postgres_changes',{event:'*',schema:'public',table:'posts'},()=>{if(currentView==='home')refreshFeed();})
+ .on('postgres_changes',{event:'*',schema:'public',table:'likes'},()=>{if(currentView==='home')refreshFeed();})
+ .on('postgres_changes',{event:'*',schema:'public',table:'comments'},()=>{if(currentView==='home')refreshFeed();})
+ .subscribe();
 client.auth.getSession().then(async({data,error})=>{if(error)console.error(error);currentUser=data.session?.user||null;await loadProfile();await showView('home');});
 client.auth.onAuthStateChange(async(event,session)=>{if(event==='SIGNED_IN'||event==='SIGNED_OUT'||event==='TOKEN_REFRESHED'){currentUser=session?.user||null;await loadProfile();if(currentView==='profile')showProfile();else if(currentView==='home')refreshFeed();}});
 })();
