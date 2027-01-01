@@ -1,15 +1,63 @@
 <!doctype html>
-<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0F172A"><meta name="description" content="VIREW — مساحة اجتماعية تجمع الناس والمحتوى والمحادثات."><title>VIREW — Social Platform</title><link rel="stylesheet" href="styles.css"></head>
-<body><div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
-<header class="topbar glass"><a class="brand" href="#"><span class="brand-mark">V</span><span>VIREW</span></a><label class="global-search"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><input id="globalSearch" placeholder="ابحث عن أشخاص ومجتمعات ومحتوى"></label><div class="top-actions"><button class="soft-btn" id="openAuth">دخول / حساب جديد</button><button class="icon-btn" aria-label="الإشعارات">♧<i class="ping"></i></button><button class="icon-btn" data-view="messages" aria-label="الرسائل">➤</button><button class="avatar" title="تسجيل الدخول" id="avatarLogin">ز</button></div></header>
-<main class="layout"><aside class="sidebar glass"><div class="side-profile"><div class="avatar big">ز</div><div><strong>زائر</strong><small>@guest</small></div></div><nav class="side-nav"><button class="nav-link active" data-view="home"><span>⌂</span> الرئيسية</button><button class="nav-link" data-view="explore"><span>⌕</span> استكشاف</button><button class="nav-link" data-view="reels"><span>▷</span> المقاطع</button><button class="nav-link" data-view="communities"><span>◉</span> المجتمعات</button><button class="nav-link" data-view="messages"><span>✉</span> الرسائل</button><button class="nav-link" data-view="profile"><span>♙</span> ملفي الشخصي</button><button class="nav-link" data-view="settings"><span>⚙</span> الإعدادات</button></nav><button class="soft-btn wide" id="sidebarLogin">تسجيل الدخول / إنشاء حساب</button><button class="primary-btn wide" id="createPost">＋ إنشاء محتوى</button><div class="sidebar-foot"><span class="online-dot"></span> VIREW Preview <small>v0.1.0</small></div></aside>
-<section class="feed-column"><div class="welcome-row"><div><p class="eyebrow">مساحتك، بطريقتك</p><h1 id="viewTitle">الرئيسية</h1><p class="muted">اكتشف ما يشاركه مجتمعك اليوم.</p></div><button class="soft-btn" id="refreshFeed">↻ تحديث</button></div>
-<div id="sectionContent" hidden></div><div id="homeContent"><section class="stories glass"><div class="section-head"><strong>القصص</strong><button class="text-btn">عرض الكل</button></div><div class="story-list"><button class="story add-story"><span class="story-ring"><b>＋</b></span><small>قصتك</small></button><button class="story"><span class="story-ring"><b class="face f1">A</b></span><small>Amira</small></button><button class="story"><span class="story-ring"><b class="face f2">Y</b></span><small>Youssef</small></button><button class="story"><span class="story-ring"><b class="face f3">M</b></span><small>Mariem</small></button><button class="story"><span class="story-ring"><b class="face f4">K</b></span><small>Karim</small></button><button class="story"><span class="story-ring"><b class="face f5">L</b></span><small>Lina</small></button></div></section>
-<section class="composer glass"><div class="composer-top"><div class="avatar">ز</div><button id="composerPrompt">بماذا تفكر؟ شارك شيئاً مع مجتمعك...</button></div><div class="composer-actions"><button>▧ صورة</button><button>▷ فيديو</button><button>◉ استطلاع</button><button class="primary-btn" id="composerCreate">نشر</button></div></section>
-<div id="posts"><article class="post glass"><div class="post-head"><div class="avatar f1">A</div><div class="post-author"><strong>Amira Ben Salem <span class="verified">✓</span></strong><small>@amira · منذ 12 دقيقة · حساب نموذجي</small></div><button class="more">•••</button></div><p>أول يوم في مساحة VIREW الجديدة ✨ متحمسة لاكتشاف ما سيصنعه هذا المجتمع!</p><div class="post-art art-one"><span>CREATE<br>YOUR SPACE.</span></div><div class="post-stats"><span>♡ 128 إعجاباً</span><span>24 تعليقاً · 8 مشاركات</span></div><div class="post-actions"><button class="like">♡ إعجاب</button><button>▢ تعليق</button><button>↗ مشاركة</button><button class="save">♧ حفظ</button></div></article>
-<article class="post glass"><div class="post-head"><div class="avatar f3">M</div><div class="post-author"><strong>Mohamed K.</strong><small>@mohamed · منذ ساعة · حساب نموذجي</small></div><button class="more">•••</button></div><p>ما أكثر ميزة تتمنون وجودها في منصة اجتماعية جديدة؟</p><div class="poll"><strong>تصويت المجتمع</strong><button>محادثات ومجموعات <span>48%</span></button><button>فيديوهات ومقاطع <span>32%</span></button><button>مجتمعات وقنوات <span>20%</span></button></div><div class="post-actions"><button class="like">♡ إعجاب</button><button>▢ تعليق</button><button>↗ مشاركة</button><button class="save">♧ حفظ</button></div></article></div></section></div>
-<aside class="right-column"><section class="glass side-card"><div class="section-head"><strong>اقتراحات لك</strong><button class="text-btn">المزيد</button></div><div class="suggestion"><div class="avatar f2">Y</div><div><strong>Youssef Ali</strong><small>@youssef</small></div><button class="follow">＋</button></div><div class="suggestion"><div class="avatar f4">K</div><div><strong>Karim H.</strong><small>@karim</small></div><button class="follow">＋</button></div><div class="suggestion"><div class="avatar f5">L</div><div><strong>Lina S.</strong><small>@lina</small></div><button class="follow">＋</button></div></section>
-<section class="glass side-card"><div class="section-head"><strong>المجتمعات النشطة</strong><span class="online-dot"></span></div><div class="community"><b class="community-icon">⌘</b><div><strong>Creators Hub</strong><small>2.4k عضو · 86 متصلاً</small></div></div><div class="community"><b class="community-icon cyan">✧</b><div><strong>Tech & Future</strong><small>1.8k عضو · 42 متصلاً</small></div></div><div class="community"><b class="community-icon gold">◈</b><div><strong>Design Lounge</strong><small>960 عضو · 19 متصلاً</small></div></div></section><section class="glass side-card mini-note"><strong>VIREW <span class="verified">✓</span></strong><p>منصة واحدة. مساحات لا نهائية.</p><small>المعاينة الأولية · ليست خدمة إنتاجية بعد.</small></section></aside></main>
-<nav class="mobile-dock glass"><button class="active" data-view="home">⌂</button><button data-view="explore">⌕</button><button class="dock-create" id="mobileCreate">＋</button><button data-view="messages">✉</button><button data-view="profile">♙</button></nav>
-<dialog id="authDialog" class="modal"><form method="dialog" class="modal-card glass"><button type="button" class="close" aria-label="إغلاق">×</button><div class="brand modal-brand"><span class="brand-mark">V</span><span>VIREW</span></div><p class="eyebrow" id="authEyebrow">أهلاً بعودتك</p><h2>ادخل إلى مساحتك</h2><div class="auth-tabs"><button type="button" class="selected" data-auth="login">تسجيل الدخول</button><button type="button" data-auth="signup">إنشاء حساب</button></div><label class="field">اسم المستخدم<input autocomplete="username" placeholder="@username" required></label><label class="field">كلمة المرور<input type="password" id="authPassword" autocomplete="current-password" placeholder="كلمة المرور" required></label><p class="security-note">تسجيل الدخول غير مربوط بخادم بعد. لا تستخدم كلمة مرورك الحقيقية هنا.</p><button class="primary-btn wide" type="button" id="authContinue">متابعة المعاينة</button><button class="text-btn guest" type="button" id="guestContinue">التصفح كزائر</button><p class="muted tiny">واجهة تجريبية فقط: لم يتم تفعيل إنشاء الحسابات أو تسجيل الدخول الحقيقي بعد.</p></form></dialog>
-<dialog id="createDialog" class="modal"><form method="dialog" class="modal-card glass"><button class="close">×</button><h2>إنشاء محتوى</h2><textarea placeholder="اكتب ما تريد مشاركته..." rows="4"></textarea><div class="composer-actions"><button type="button" class="soft-btn">▧ إضافة صورة</button><button type="button" class="primary-btn" id="demoPublish">نشر تجريبي</button></div></form></dialog><div class="toast" id="toast" role="status"></div><script src="app.js"></script></body></html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0F172A">
+<meta name="description" content="VIREW — منصة اجتماعية عربية تستقبل مجتمعها الأول."><title>VIREW — Social Platform</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+<div class="preview-banner" role="status"><span class="preview-dot"></span> نسخة تجريبية — الحسابات والخدمات الاجتماعية قيد الإعداد</div>
+<header class="topbar glass">
+<a class="brand" href="#" aria-label="VIREW الرئيسية"><span class="brand-mark">V</span><span>VIREW</span></a>
+<label class="global-search"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><input id="globalSearch" placeholder="البحث غير متاح حالياً" disabled></label>
+<div class="top-actions"><button class="soft-btn" id="openAuth">الحسابات قريباً</button><button class="icon-btn" disabled aria-label="الإشعارات قريباً">♧</button><button class="icon-btn" disabled aria-label="الرسائل قريباً">➤</button><button class="avatar" id="avatarLogin" aria-label="الحساب">؟</button></div>
+</header>
+<main class="layout">
+<aside class="sidebar glass">
+<div class="side-profile"><div class="avatar big">؟</div><div><strong>زائر</strong><small>لم تسجّل الدخول</small></div></div>
+<nav class="side-nav">
+<button class="nav-link active" data-view="home"><span>⌂</span> الرئيسية</button>
+<button class="nav-link" data-view="explore"><span>⌕</span> استكشاف</button>
+<button class="nav-link" data-view="reels"><span>▷</span> المقاطع</button>
+<button class="nav-link" data-view="communities"><span>◉</span> المجتمعات</button>
+<button class="nav-link" data-view="messages"><span>✉</span> الرسائل</button>
+<button class="nav-link" data-view="profile"><span>♙</span> ملفي الشخصي</button>
+<button class="nav-link" data-view="settings"><span>⚙</span> الإعدادات</button>
+</nav>
+<button class="soft-btn wide" id="sidebarLogin">إنشاء حساب / تسجيل الدخول</button>
+<button class="primary-btn wide" id="createPost" disabled>＋ إنشاء محتوى · قريباً</button>
+<div class="sidebar-foot"><span class="online-dot"></span> VIREW Preview <small>v0.1.0</small></div>
+</aside>
+<section class="feed-column">
+<div class="welcome-row"><div><p class="eyebrow">مساحتك، بطريقتك</p><h1 id="viewTitle">الرئيسية</h1><p class="muted">مكانك لمشاركة الأفكار والتواصل.</p></div></div>
+<div id="sectionContent" hidden></div>
+<div id="homeContent">
+<section class="welcome-card glass empty-state">
+<div class="welcome-symbol">V</div><p class="eyebrow">أهلاً بك في VIREW</p>
+<h2>نبدأ مجتمعنا من هنا.</h2>
+<p>لا توجد منشورات بعد، كن أول من يشارك.</p>
+<button class="primary-btn" disabled>إنشاء أول منشور · قريباً</button>
+</section>
+<section class="glass empty-strip"><div class="empty-icon">◉</div><div><strong>المجتمعات تبدأ بك</strong><p>أنشئ أول مجتمع واجمع الأشخاص حول اهتمام مشترك.</p></div><button class="soft-btn" disabled>إنشاء أول مجتمع · قريباً</button></section>
+<section class="glass empty-strip"><div class="empty-icon">◎</div><div><strong>لا توجد قصص بعد</strong><p>ستظهر القصص هنا عندما يبدأ الأعضاء بالمشاركة.</p></div></section>
+</div>
+</section>
+<aside class="right-column">
+<section class="glass side-card empty-aside"><div class="empty-icon">⌕</div><strong>اكتشف أعضاء VIREW</strong><p>ستظهر اقتراحات الحسابات بعد انضمام مستخدمين حقيقيين.</p></section>
+<section class="glass side-card empty-aside"><div class="empty-icon">◉</div><strong>مجتمعات VIREW</strong><p>لا توجد مجتمعات بعد. كن من المؤسسين.</p></section>
+<section class="glass side-card mini-note"><strong>VIREW</strong><p>منصة جديدة. مجتمع حقيقي.</p><small>نجهّز الأساس الآمن قبل استقبال الحسابات.</small></section>
+</aside>
+</main>
+<nav class="mobile-dock glass"><button class="active" data-view="home" aria-label="الرئيسية">⌂</button><button data-view="explore" aria-label="استكشاف">⌕</button><button class="dock-create" disabled aria-label="إنشاء قريباً">＋</button><button data-view="messages" aria-label="الرسائل">✉</button><button data-view="profile" aria-label="الملف الشخصي">♙</button></nav>
+<dialog id="authDialog" class="modal">
+<div class="modal-card glass"><button type="button" class="close" id="closeAuth" aria-label="إغلاق">×</button>
+<div class="brand modal-brand"><span class="brand-mark">V</span><span>VIREW</span></div>
+<p class="eyebrow">قريباً</p><h2>الحسابات قيد التجهيز</h2>
+<p class="muted auth-explain">نعمل على ربط تسجيل الدخول وإنشاء الحسابات بخدمة مصادقة آمنة وقاعدة بيانات مستقلة لـ VIREW. لن نطلب كلمة مرور قبل تشغيل النظام الحقيقي.</p>
+<button class="primary-btn wide" disabled>التسجيل غير متاح بعد</button>
+<p class="muted tiny">سيبقى تنبيه «نسخة تجريبية» ظاهراً حتى نختبر إنشاء الحساب وتسجيل الدخول بنجاح.</p>
+</div></dialog>
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js"></script>
+</body></html>
